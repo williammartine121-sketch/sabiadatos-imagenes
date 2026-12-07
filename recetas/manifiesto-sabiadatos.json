@@ -1,0 +1,63 @@
+{
+  "updatedAt": "2026-12-07",
+  "channel": "Facebook SabiaDatos",
+  "runStatus": "assets_uploaded_waiting_for_buffer_schedule",
+  "recipes": [
+    {
+      "title": "Tamales de elote 😋🌽",
+      "slug": "tamales-de-elote",
+      "image": "recetas/tamales-de-elote.webp",
+      "publicImage": "https://raw.githubusercontent.com/williammartine121-sketch/sabiadatos-imagenes/main/recetas/tamales-de-elote.webp",
+      "caption": "Ingredientes (12 tamales): 6 elotes tiernos (aprox. 4 tazas de granos), 250 g de harina de maíz para tamal, 120 g de mantequilla suave, 150 g de azúcar, 1 cucharadita de polvo para hornear, ½ cucharadita de sal, 120 ml de leche y 12 hojas de maíz secas.\nPreparación: 1) Remoja las hojas en agua caliente durante 30 minutos y escúrrelas. 2) Desgrana los elotes y licúa los granos con la leche, dejando algo de textura. 3) Bate la mantequilla con el azúcar; agrega la mezcla de elote, la harina, el polvo para hornear y la sal. 4) Pon 2–3 cucharadas de masa en cada hoja, dobla los lados y la punta. 5) Acomoda los tamales de pie en una vaporera con agua sin que toque la rejilla. Tapa y cocina a vapor suave de 60 a 75 minutos; estarán cuando la masa se desprenda de la hoja. 6) Déjalos reposar 10 minutos antes de servir. ¡Quedan tiernos, dulces y con todo el sabor del elote!"
+    },
+    {
+      "title": "Flan de cajeta 🍮🍯",
+      "slug": "flan-de-cajeta",
+      "image": "recetas/flan-de-cajeta.webp",
+      "publicImage": "https://raw.githubusercontent.com/williammartine121-sketch/sabiadatos-imagenes/main/recetas/flan-de-cajeta.webp",
+      "caption": "Ingredientes (8 porciones): ½ taza de azúcar, ⅓ taza de cajeta para el molde, 1 lata de leche condensada (397 g), 1 lata de leche evaporada (360 ml), 4 huevos, 1 cucharadita de vainilla y agua caliente para el baño María.\nPreparación: 1) Calienta el horno a 180 °C. 2) Derrite el azúcar en una sartén a fuego medio hasta obtener caramelo ámbar; viértelo con cuidado en un molde y agrega la cajeta. 3) Licúa la leche condensada, la evaporada, los huevos y la vainilla hasta integrar. 4) Vierte en el molde y cúbrelo con papel aluminio. 5) Colócalo dentro de una fuente con agua caliente hasta la mitad del molde y hornea de 55 a 65 minutos, hasta que el centro tiemble ligeramente y un palillo salga casi limpio. 6) Enfría, refrigera al menos 4 horas y desmolda. ¡Un postre cremoso con un toque irresistible de cajeta!"
+    },
+    {
+      "title": "Enchiladas verdes con pollo 🌶️🍗",
+      "slug": "enchiladas-verdes-con-pollo",
+      "image": "recetas/enchiladas-verdes-con-pollo.webp",
+      "publicImage": "https://raw.githubusercontent.com/williammartine121-sketch/sabiadatos-imagenes/main/recetas/enchiladas-verdes-con-pollo.webp",
+      "caption": "Ingredientes (4 porciones): 12 tortillas de maíz, 500 g de pollo cocido y deshebrado, 700 g de tomatillos, 2 chiles serranos, ¼ de cebolla, 1 diente de ajo, ½ taza de cilantro, 1 taza de caldo de pollo, 1 cucharada de aceite, ½ cucharadita de sal, ½ taza de crema y 100 g de queso fresco.\nPreparación: 1) Hierve los tomatillos y los chiles durante 8–10 minutos, hasta que cambien de color. 2) Licúalos con cebolla, ajo, cilantro, caldo y sal. 3) Calienta el aceite en una cacerola, vierte la salsa y cocina 8 minutos a fuego medio-bajo. 4) Calienta las tortillas para ablandarlas; rellena cada una con pollo y enróllala. 5) Acomódalas en un refractario, cúbrelas con salsa y hornea a 190 °C durante 10 minutos, o caliéntalas tapadas en una sartén. 6) Sirve con crema y queso fresco. ¡Salsa verde casera y tortillas suaves para compartir!"
+    },
+    {
+      "title": "Pastel de tres leches 🎂🥛",
+      "slug": "pastel-tres-leches",
+      "image": "recetas/pastel-tres-leches.webp",
+      "publicImage": "https://raw.githubusercontent.com/williammartine121-sketch/sabiadatos-imagenes/main/recetas/pastel-tres-leches.webp",
+      "caption": "Ingredientes (10 porciones): 2 tazas de harina, 1½ cucharaditas de polvo para hornear, 5 huevos separados, 1 taza de azúcar, ⅓ taza de leche, 1 cucharadita de vainilla; para remojar: 1 lata de leche evaporada (354 ml), 1 lata de leche condensada (397 g) y 1 taza de crema; para cubrir: 2 tazas de crema para batir fría, ¼ taza de azúcar y 1 taza de fresas.\nPreparación: 1) Calienta el horno a 175 °C y engrasa un molde de 23 × 33 cm. 2) Bate las claras a punto espumoso, agrega poco a poco el azúcar y luego las yemas, una por una. 3) Incorpora harina y polvo para hornear cernidos alternando con la leche y la vainilla. 4) Hornea 30–35 minutos, hasta que al insertar un palillo salga limpio. Enfría y pincha la superficie con un tenedor. 5) Mezcla las tres leches y viértelas poco a poco sobre el bizcocho; refrigera 4 horas. 6) Bate la crema fría con el azúcar, cubre el pastel y decora con fresas. ¡Esponjoso, húmedo y perfecto para celebrar!"
+    },
+    {
+      "title": "Chilaquiles rojos con huevo 🍳🌶️",
+      "slug": "chilaquiles-rojos-con-huevo",
+      "image": "recetas/chilaquiles-rojos-con-huevo.webp",
+      "publicImage": "https://raw.githubusercontent.com/williammartine121-sketch/sabiadatos-imagenes/main/recetas/chilaquiles-rojos-con-huevo.webp",
+      "caption": "Ingredientes (4 porciones): 12 tortillas de maíz del día anterior, 5 jitomates, 3 chiles guajillo sin semillas, ¼ de cebolla, 1 diente de ajo, ½ taza de caldo, 3 cucharadas de aceite, sal al gusto, 4 huevos, 100 g de queso fresco y ¼ taza de crema.\nPreparación: 1) Corta las tortillas en triángulos y dóralas por tandas en el aceite; escúrrelas. 2) Hierve los jitomates y guajillos 8 minutos; licúa con cebolla, ajo, caldo y una pizca de sal. 3) Cocina la salsa en una sartén durante 8 minutos a fuego medio. 4) Agrega los totopos y mezcla 1–2 minutos para que se impregnen sin perder toda su textura. 5) Fríe los huevos aparte y sírvelos encima de los chilaquiles. 6) Termina con queso fresco y crema. ¡Un desayuno mexicano lleno de sabor y textura!"
+    },
+    {
+      "title": "Arroz con leche casero 🍚🥛",
+      "slug": "arroz-con-leche",
+      "image": "recetas/arroz-con-leche.webp",
+      "publicImage": "https://raw.githubusercontent.com/williammartine121-sketch/sabiadatos-imagenes/main/recetas/arroz-con-leche.webp",
+      "caption": "Ingredientes (6 porciones): 1 taza de arroz, 2 tazas de agua, 1 raja de canela, 1 litro de leche, 1 lata de leche condensada (397 g), ½ taza de pasas, 1 cucharadita de vainilla, una pizca de sal y canela molida al gusto.\nPreparación: 1) Enjuaga el arroz. Ponlo en una olla con el agua, la raja de canela y la sal; cocina a fuego medio 15 minutos, hasta que absorba casi toda el agua. 2) Añade la leche y cocina a fuego bajo de 25 a 30 minutos, revolviendo con frecuencia para que no se pegue. 3) Incorpora la leche condensada y las pasas; cocina 5 minutos más. 4) Apaga el fuego, agrega la vainilla y retira la raja de canela. 5) Sirve tibio o frío con canela molida. ¡Cremoso y reconfortante, como hecho en casa!"
+    },
+    {
+      "title": "Tortitas de papa con queso 🥔🧀",
+      "slug": "tortitas-de-papa-con-queso",
+      "image": "recetas/tortitas-de-papa-con-queso.webp",
+      "publicImage": "https://raw.githubusercontent.com/williammartine121-sketch/sabiadatos-imagenes/main/recetas/tortitas-de-papa-con-queso.webp",
+      "caption": "Ingredientes (4 porciones): 1 kg de papas, 150 g de queso Oaxaca deshebrado, 1 huevo, ⅓ taza de harina, ½ cucharadita de sal, pimienta al gusto y 3 cucharadas de aceite.\nPreparación: 1) Hierve las papas con cáscara en agua durante 20–25 minutos, hasta que estén suaves; escúrrelas, pélalas y machácalas. 2) Deja entibiar y mezcla con el huevo, la harina, la sal y la pimienta. 3) Forma tortitas, coloca queso en el centro y sella bien los bordes. 4) Calienta el aceite en una sartén a fuego medio. Cocina las tortitas de 3 a 4 minutos por lado, hasta que estén doradas y calientes por dentro. 5) Escúrrelas sobre papel absorbente y sirve con salsa. ¡Crujientes por fuera y con queso derretido en el centro!"
+    },
+    {
+      "title": "Gelatina mosaico de leche 🍮🌈",
+      "slug": "gelatina-mosaico",
+      "image": "recetas/gelatina-mosaico.webp",
+      "publicImage": "https://raw.githubusercontent.com/williammartine121-sketch/sabiadatos-imagenes/main/recetas/gelatina-mosaico.webp",
+      "caption": "Ingredientes (10 porciones): 4 sobres de gelatina de sabores (85 g cada uno), 4 tazas de agua hirviendo y 4 tazas de agua fría; para la mezcla de leche: 3 sobres de grenetina sin sabor (7 g cada uno), ½ taza de agua fría, 1 lata de leche evaporada (354 ml), 1 lata de leche condensada (397 g), 1 taza de leche y 1 cucharadita de vainilla.\nPreparación: 1) Prepara cada gelatina de sabor disolviendo un sobre en 1 taza de agua hirviendo; añade 1 taza de agua fría. Refrigera en recipientes separados hasta que cuajen (4 horas) y corta en cubos. 2) Espolvorea la grenetina sobre ½ taza de agua fría y deja reposar 5 minutos. 3) Caliéntala en intervalos de 10 segundos hasta que se disuelva, sin hervir. Mézclala con las tres leches y la vainilla. 4) Acomoda los cubos de colores en un molde ligeramente engrasado y vierte encima la mezcla de leche ya tibia. 5) Refrigera al menos 4 horas hasta que firme. ¡Colorida, fresca y perfecta para compartir!"
+    }
+  ]
+}
