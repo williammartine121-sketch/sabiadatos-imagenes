@@ -1,129 +1,70 @@
 {
-  "updatedAt": "2026-12-07T17:52:00Z",
+  "updatedAt": "2026-12-08",
   "channel": "Facebook SabiaDatos",
-  "runStatus": "scheduled",
-  "posts": [
-    {
-      "title": "Tamales de elote 😋🌽",
-      "slug": "tamales-de-elote",
-      "postId": "6b16f2166e5e5c39661aec80",
-      "status": "scheduled",
-      "dueAt": "2026-12-07T18:00:00.000Z",
-      "channelId": "6b16d7b35ead0a865d46a461",
-      "image": "recetas/tamales-de-elote.webp",
-      "publicImage": "https://raw.githubusercontent.com/williammartine121-sketch/sabiadatos-imagenes/main/recetas/tamales-de-elote.webp"
-    },
-    {
-      "title": "Flan de cajeta 🍮🍯",
-      "slug": "flan-de-cajeta",
-      "postId": "6b16f21ad2b93f464cf37783",
-      "status": "scheduled",
-      "dueAt": "2026-12-07T19:00:00.000Z",
-      "channelId": "6b16d7b35ead0a865d46a461",
-      "image": "recetas/flan-de-cajeta.webp",
-      "publicImage": "https://raw.githubusercontent.com/williammartine121-sketch/sabiadatos-imagenes/main/recetas/flan-de-cajeta.webp"
-    },
-    {
-      "title": "Enchiladas verdes con pollo 🌶️🍗",
-      "slug": "enchiladas-verdes-con-pollo",
-      "postId": "6b16f21ed2b93f464cf37b74",
-      "status": "scheduled",
-      "dueAt": "2026-12-07T20:00:00.000Z",
-      "channelId": "6b16d7b35ead0a865d46a461",
-      "image": "recetas/enchiladas-verdes-con-pollo.webp",
-      "publicImage": "https://raw.githubusercontent.com/williammartine121-sketch/sabiadatos-imagenes/main/recetas/enchiladas-verdes-con-pollo.webp"
-    },
-    {
-      "title": "Pastel de tres leches 🎂🥛",
-      "slug": "pastel-tres-leches",
-      "postId": "6b16f221d2b93f464cf37c69",
-      "status": "scheduled",
-      "dueAt": "2026-12-07T21:00:00.000Z",
-      "channelId": "6b16d7b35ead0a865d46a461",
-      "image": "recetas/pastel-tres-leches.webp",
-      "publicImage": "https://raw.githubusercontent.com/williammartine121-sketch/sabiadatos-imagenes/main/recetas/pastel-tres-leches.webp"
-    },
-    {
-      "title": "Chilaquiles rojos con huevo 🍳🌶️",
-      "slug": "chilaquiles-rojos-con-huevo",
-      "postId": "6b16f2246adf7a9748caf70e",
-      "status": "scheduled",
-      "dueAt": "2026-12-07T22:00:00.000Z",
-      "channelId": "6b16d7b35ead0a865d46a461",
-      "image": "recetas/chilaquiles-rojos-con-huevo.webp",
-      "publicImage": "https://raw.githubusercontent.com/williammartine121-sketch/sabiadatos-imagenes/main/recetas/chilaquiles-rojos-con-huevo.webp"
-    },
-    {
-      "title": "Arroz con leche casero 🍚🥛",
-      "slug": "arroz-con-leche",
-      "postId": "6b16f2285606304cbb0be62c",
-      "status": "scheduled",
-      "dueAt": "2026-12-07T23:00:00.000Z",
-      "channelId": "6b16d7b35ead0a865d46a461",
-      "image": "recetas/arroz-con-leche.webp",
-      "publicImage": "https://raw.githubusercontent.com/williammartine121-sketch/sabiadatos-imagenes/main/recetas/arroz-con-leche.webp"
-    },
-    {
-      "title": "Tortitas de papa con queso 🥔🧀",
-      "slug": "tortitas-de-papa-con-queso",
-      "postId": "6b16f22b6e5e5c39661af828",
-      "status": "scheduled",
-      "dueAt": "2026-12-08T00:00:00.000Z",
-      "channelId": "6b16d7b35ead0a865d46a461",
-      "image": "recetas/tortitas-de-papa-con-queso.webp",
-      "publicImage": "https://raw.githubusercontent.com/williammartine121-sketch/sabiadatos-imagenes/main/recetas/tortitas-de-papa-con-queso.webp"
-    },
-    {
-      "title": "Gelatina mosaico de leche 🍮🌈",
-      "slug": "gelatina-mosaico",
-      "postId": "6b16f22fd9995ed1b161f867",
-      "status": "scheduled",
-      "dueAt": "2026-12-08T01:00:00.000Z",
-      "channelId": "6b16d7b35ead0a865d46a461",
-      "image": "recetas/gelatina-mosaico.webp",
-      "publicImage": "https://raw.githubusercontent.com/williammartine121-sketch/sabiadatos-imagenes/main/recetas/gelatina-mosaico.webp"
-    }
+  "runStatus": "assets_uploaded_waiting_for_buffer_schedule",
+  "previousRunTitles": [
+    "Pupusas revueltas",
+    "Cheesecake de guayaba",
+    "Empanadas de plátano con frijoles y queso",
+    "Cubos de cilantro en aceite",
+    "Conservación de sobras"
   ],
   "recipes": [
     {
-      "title": "Tamales de elote 😋🌽",
-      "slug": "tamales-de-elote",
-      "caption": "Ingredientes (12 tamales): 6 elotes tiernos (aprox. 4 tazas de granos), 250 g de harina de maíz para tamal, 120 g de mantequilla suave, 150 g de azúcar, 1 cucharadita de polvo para hornear, ½ cucharadita de sal, 120 ml de leche y 12 hojas de maíz secas.\nPreparación: 1) Remoja las hojas en agua caliente durante 30 minutos y escúrrelas. 2) Desgrana los elotes y licúa los granos con la leche, dejando algo de textura. 3) Bate la mantequilla con el azúcar; agrega la mezcla de elote, la harina, el polvo para hornear y la sal. 4) Pon 2–3 cucharadas de masa en cada hoja, dobla los lados y la punta. 5) Acomoda los tamales de pie en una vaporera con agua sin que toque la rejilla. Tapa y cocina a vapor suave de 60 a 75 minutos; estarán cuando la masa se desprenda de la hoja. 6) Déjalos reposar 10 minutos antes de servir. ¡Quedan tiernos, dulces y con todo el sabor del elote!"
+      "slug": "sopa-de-tortilla",
+      "title": "Sopa de tortilla casera 🍲🌶️",
+      "caption": "Ingredientes (4 porciones): 8 tortillas de maíz, 5 jitomates, 2 chiles pasilla sin semillas, ¼ de cebolla, 1 diente de ajo, 1 litro de caldo de pollo, 2 cucharadas de aceite, 1 cucharadita de sal, 1 aguacate, 100 g de queso fresco y ¼ taza de crema. Preparación: 1) Corta las tortillas en tiras y dóralas en una sartén con 1 cucharada de aceite; escurre. 2) Tuesta los chiles 10 segundos por lado en sartén seca y remójalos 10 minutos en agua caliente. 3) Licúa jitomates, cebolla, ajo y un chile con ½ taza de caldo. 4) Calienta el resto del aceite en una olla, vierte la salsa y cocina 8 minutos; agrega el caldo y la sal. Hierve suavemente 15 minutos. 5) Sirve el caldo sobre las tiras de tortilla y añade aguacate, queso, crema y el chile restante en tiras. ¡Calientita, crujiente y llena de sabor!",
+      "image": "recetas/sopa-de-tortilla.webp",
+      "publicImage": "https://raw.githubusercontent.com/williammartine121-sketch/sabiadatos-imagenes/main/recetas/sopa-de-tortilla.webp"
     },
     {
-      "title": "Flan de cajeta 🍮🍯",
-      "slug": "flan-de-cajeta",
-      "caption": "Ingredientes (8 porciones): ½ taza de azúcar, ⅓ taza de cajeta para el molde, 1 lata de leche condensada (397 g), 1 lata de leche evaporada (360 ml), 4 huevos, 1 cucharadita de vainilla y agua caliente para el baño María.\nPreparación: 1) Calienta el horno a 180 °C. 2) Derrite el azúcar en una sartén a fuego medio hasta obtener caramelo ámbar; viértelo con cuidado en un molde y agrega la cajeta. 3) Licúa la leche condensada, la evaporada, los huevos y la vainilla hasta integrar. 4) Vierte en el molde y cúbrelo con papel aluminio. 5) Colócalo dentro de una fuente con agua caliente hasta la mitad del molde y hornea de 55 a 65 minutos, hasta que el centro tiemble ligeramente y un palillo salga casi limpio. 6) Enfría, refrigera al menos 4 horas y desmolda. ¡Un postre cremoso con un toque irresistible de cajeta!"
+      "slug": "picadillo-mexicano",
+      "title": "Picadillo mexicano con papas 🥘🥔",
+      "caption": "Ingredientes (4 porciones): 500 g de carne molida de res, 2 papas medianas (300 g), 2 zanahorias, 3 jitomates, ¼ de cebolla, 1 diente de ajo, 1 taza de chícharos, 1 taza de caldo, 1 cucharada de aceite, ½ cucharadita de comino y sal al gusto. Preparación: 1) Pela las papas y zanahorias y córtalas en cubitos. 2) Licúa los jitomates con cebolla, ajo y ½ taza de caldo. 3) Calienta el aceite en una olla y cocina la carne 6–8 minutos, separándola con una cuchara hasta que pierda el color rosado. 4) Añade papas, zanahoria, salsa, comino, sal y el resto del caldo. Tapa y cocina a fuego medio-bajo 20 minutos. 5) Agrega los chícharos y cocina 5–7 minutos más, hasta que las verduras estén suaves. ¡Sírvelo con arroz o tortillas recién calentadas!",
+      "image": "recetas/picadillo-mexicano.webp",
+      "publicImage": "https://raw.githubusercontent.com/williammartine121-sketch/sabiadatos-imagenes/main/recetas/picadillo-mexicano.webp"
     },
     {
-      "title": "Enchiladas verdes con pollo 🌶️🍗",
-      "slug": "enchiladas-verdes-con-pollo",
-      "caption": "Ingredientes (4 porciones): 12 tortillas de maíz, 500 g de pollo cocido y deshebrado, 700 g de tomatillos, 2 chiles serranos, ¼ de cebolla, 1 diente de ajo, ½ taza de cilantro, 1 taza de caldo de pollo, 1 cucharada de aceite, ½ cucharadita de sal, ½ taza de crema y 100 g de queso fresco.\nPreparación: 1) Hierve los tomatillos y los chiles durante 8–10 minutos, hasta que cambien de color. 2) Licúalos con cebolla, ajo, cilantro, caldo y sal. 3) Calienta el aceite en una cacerola, vierte la salsa y cocina 8 minutos a fuego medio-bajo. 4) Calienta las tortillas para ablandarlas; rellena cada una con pollo y enróllala. 5) Acomódalas en un refractario, cúbrelas con salsa y hornea a 190 °C durante 10 minutos, o caliéntalas tapadas en una sartén. 6) Sirve con crema y queso fresco. ¡Salsa verde casera y tortillas suaves para compartir!"
+      "slug": "calabacitas-con-elote",
+      "title": "Calabacitas a la mexicana con elote 🌽🥒",
+      "caption": "Ingredientes (4 porciones): 4 calabacitas medianas (600 g), 1 taza de granos de elote, 2 jitomates, ¼ de cebolla, 1 chile poblano asado y limpio, 1 cucharada de aceite, ½ cucharadita de sal y 100 g de queso fresco. Preparación: 1) Corta las calabacitas, jitomates y chile en cubos; pica la cebolla. 2) Calienta el aceite en una sartén amplia y sofríe la cebolla 2 minutos. 3) Agrega el jitomate y cocina 4 minutos hasta que suelte jugo. 4) Incorpora calabacitas, elote, chile y sal. Tapa y cocina a fuego medio-bajo 10–12 minutos, revolviendo una vez, hasta que las calabacitas estén tiernas pero firmes. 5) Desmorona el queso encima y sirve caliente. ¡Un acompañamiento colorido, fácil y muy casero!",
+      "image": "recetas/calabacitas-con-elote.webp",
+      "publicImage": "https://raw.githubusercontent.com/williammartine121-sketch/sabiadatos-imagenes/main/recetas/calabacitas-con-elote.webp"
     },
     {
-      "title": "Pastel de tres leches 🎂🥛",
-      "slug": "pastel-tres-leches",
-      "caption": "Ingredientes (10 porciones): 2 tazas de harina, 1½ cucharaditas de polvo para hornear, 5 huevos separados, 1 taza de azúcar, ⅓ taza de leche, 1 cucharadita de vainilla; para remojar: 1 lata de leche evaporada (354 ml), 1 lata de leche condensada (397 g) y 1 taza de crema; para cubrir: 2 tazas de crema para batir fría, ¼ taza de azúcar y 1 taza de fresas.\nPreparación: 1) Calienta el horno a 175 °C y engrasa un molde de 23 × 33 cm. 2) Bate las claras a punto espumoso, agrega poco a poco el azúcar y luego las yemas, una por una. 3) Incorpora harina y polvo para hornear cernidos alternando con la leche y la vainilla. 4) Hornea 30–35 minutos, hasta que al insertar un palillo salga limpio. Enfría y pincha la superficie con un tenedor. 5) Mezcla las tres leches y viértelas poco a poco sobre el bizcocho; refrigera 4 horas. 6) Bate la crema fría con el azúcar, cubre el pastel y decora con fresas. ¡Esponjoso, húmedo y perfecto para celebrar!"
+      "slug": "pan-de-platano-con-nuez",
+      "title": "Pan de plátano con nuez 🍌🍞",
+      "caption": "Ingredientes (1 molde de 23 × 13 cm): 3 plátanos maduros (aprox. 300 g sin cáscara), 1½ tazas de harina (190 g), ½ taza de azúcar (100 g), 1 huevo, ⅓ taza de mantequilla derretida (75 g), 1 cucharadita de polvo para hornear, ½ cucharadita de bicarbonato, ¼ cucharadita de sal, 1 cucharadita de vainilla y ½ taza de nuez picada. Preparación: 1) Calienta el horno a 175 °C y engrasa el molde. 2) Machaca los plátanos; mezcla con huevo, mantequilla, azúcar y vainilla. 3) Añade harina, polvo para hornear, bicarbonato y sal; mezcla solo hasta integrar. Incorpora la nuez. 4) Vierte en el molde y hornea 50–60 minutos, hasta que un palillo salga limpio. 5) Reposa 15 minutos en el molde antes de desmoldar y enfriar. ¡Ideal para acompañar el café o compartir en la merienda!",
+      "image": "recetas/pan-de-platano-con-nuez.webp",
+      "publicImage": "https://raw.githubusercontent.com/williammartine121-sketch/sabiadatos-imagenes/main/recetas/pan-de-platano-con-nuez.webp"
     },
     {
-      "title": "Chilaquiles rojos con huevo 🍳🌶️",
-      "slug": "chilaquiles-rojos-con-huevo",
-      "caption": "Ingredientes (4 porciones): 12 tortillas de maíz del día anterior, 5 jitomates, 3 chiles guajillo sin semillas, ¼ de cebolla, 1 diente de ajo, ½ taza de caldo, 3 cucharadas de aceite, sal al gusto, 4 huevos, 100 g de queso fresco y ¼ taza de crema.\nPreparación: 1) Corta las tortillas en triángulos y dóralas por tandas en el aceite; escúrrelas. 2) Hierve los jitomates y guajillos 8 minutos; licúa con cebolla, ajo, caldo y una pizca de sal. 3) Cocina la salsa en una sartén durante 8 minutos a fuego medio. 4) Agrega los totopos y mezcla 1–2 minutos para que se impregnen sin perder toda su textura. 5) Fríe los huevos aparte y sírvelos encima de los chilaquiles. 6) Termina con queso fresco y crema. ¡Un desayuno mexicano lleno de sabor y textura!"
+      "slug": "pastel-imposible",
+      "title": "Pastel imposible de chocolate y flan 🍫🍮",
+      "caption": "Ingredientes (10 porciones): para el caramelo, ½ taza de azúcar; para el pastel, 1 taza de harina (125 g), ½ taza de azúcar, ¼ taza de cocoa, ½ cucharadita de polvo para hornear, 1 huevo, ½ taza de leche y ¼ taza de aceite; para el flan, 4 huevos, 1 lata de leche condensada (397 g), 1 lata de leche evaporada (360 ml) y 1 cucharadita de vainilla. Preparación: 1) Calienta el horno a 180 °C. Derrite el azúcar a fuego medio y cubre el fondo de un molde de rosca. 2) Mezcla harina, azúcar, cocoa y polvo para hornear; agrega huevo, leche y aceite. Vierte sobre el caramelo. 3) Licúa los ingredientes del flan y vierte despacio sobre la mezcla de chocolate. 4) Cubre el molde con aluminio y colócalo en baño María. Hornea 60–75 minutos, hasta que el pastel esté firme. 5) Enfría, refrigera 4 horas y desmolda con cuidado. ¡Dos postres en una sola rebanada!",
+      "image": "recetas/pastel-imposible.webp",
+      "publicImage": "https://raw.githubusercontent.com/williammartine121-sketch/sabiadatos-imagenes/main/recetas/pastel-imposible.webp"
     },
     {
-      "title": "Arroz con leche casero 🍚🥛",
-      "slug": "arroz-con-leche",
-      "caption": "Ingredientes (6 porciones): 1 taza de arroz, 2 tazas de agua, 1 raja de canela, 1 litro de leche, 1 lata de leche condensada (397 g), ½ taza de pasas, 1 cucharadita de vainilla, una pizca de sal y canela molida al gusto.\nPreparación: 1) Enjuaga el arroz. Ponlo en una olla con el agua, la raja de canela y la sal; cocina a fuego medio 15 minutos, hasta que absorba casi toda el agua. 2) Añade la leche y cocina a fuego bajo de 25 a 30 minutos, revolviendo con frecuencia para que no se pegue. 3) Incorpora la leche condensada y las pasas; cocina 5 minutos más. 4) Apaga el fuego, agrega la vainilla y retira la raja de canela. 5) Sirve tibio o frío con canela molida. ¡Cremoso y reconfortante, como hecho en casa!"
+      "slug": "pay-frio-de-limon",
+      "title": "Pay frío de limón 🍋🥧",
+      "caption": "Ingredientes (8 porciones): 200 g de galletas tipo María, 90 g de mantequilla derretida, 1 lata de leche condensada (397 g), 190 g de queso crema a temperatura ambiente, ½ taza (120 ml) de jugo de limón y 1 cucharadita de ralladura de limón. Preparación: 1) Tritura las galletas y mézclalas con la mantequilla. Presiona en el fondo de un molde de 20 cm y refrigera 20 minutos. 2) Bate el queso crema hasta suavizar. Añade la leche condensada, el jugo y la ralladura; bate hasta que espese. 3) Vierte sobre la base y alisa. 4) Refrigera al menos 6 horas, hasta que esté firme. 5) Decora con ralladura fina y corta frío. ¡Un postre fresco, sencillo y perfecto para días calurosos!",
+      "image": "recetas/pay-frio-de-limon.webp",
+      "publicImage": "https://raw.githubusercontent.com/williammartine121-sketch/sabiadatos-imagenes/main/recetas/pay-frio-de-limon.webp"
     },
     {
-      "title": "Tortitas de papa con queso 🥔🧀",
-      "slug": "tortitas-de-papa-con-queso",
-      "caption": "Ingredientes (4 porciones): 1 kg de papas, 150 g de queso Oaxaca deshebrado, 1 huevo, ⅓ taza de harina, ½ cucharadita de sal, pimienta al gusto y 3 cucharadas de aceite.\nPreparación: 1) Hierve las papas con cáscara en agua durante 20–25 minutos, hasta que estén suaves; escúrrelas, pélalas y machácalas. 2) Deja entibiar y mezcla con el huevo, la harina, la sal y la pimienta. 3) Forma tortitas, coloca queso en el centro y sella bien los bordes. 4) Calienta el aceite en una sartén a fuego medio. Cocina las tortitas de 3 a 4 minutos por lado, hasta que estén doradas y calientes por dentro. 5) Escúrrelas sobre papel absorbente y sirve con salsa. ¡Crujientes por fuera y con queso derretido en el centro!"
+      "slug": "tostadas-de-tinga",
+      "title": "Tostadas de tinga de pollo 🍗🌮",
+      "caption": "Ingredientes (6 tostadas): 500 g de pechuga de pollo cocida y deshebrada, 6 tostadas horneadas, 3 jitomates, 1 cebolla mediana en plumas, 1 chile chipotle adobado, ½ taza de caldo, 1 cucharada de aceite, ½ cucharadita de sal, ½ taza de lechuga picada, ½ taza de crema y 60 g de queso fresco. Preparación: 1) Licúa jitomates, chipotle, caldo y sal. 2) Calienta el aceite en una sartén y cocina la cebolla 5 minutos hasta que esté suave. 3) Añade la salsa y cocina 8 minutos a fuego medio. 4) Incorpora el pollo y cocina tapado 10 minutos a fuego bajo, revolviendo ocasionalmente. 5) Sirve sobre tostadas y agrega lechuga, crema y queso. ¡Crujientes, sabrosas y fáciles de preparar!",
+      "image": "recetas/tostadas-de-tinga.webp",
+      "publicImage": "https://raw.githubusercontent.com/williammartine121-sketch/sabiadatos-imagenes/main/recetas/tostadas-de-tinga.webp"
     },
     {
-      "title": "Gelatina mosaico de leche 🍮🌈",
-      "slug": "gelatina-mosaico",
-      "caption": "Ingredientes (10 porciones): 4 sobres de gelatina de sabores (85 g cada uno), 4 tazas de agua hirviendo y 4 tazas de agua fría; para la mezcla de leche: 3 sobres de grenetina sin sabor (7 g cada uno), ½ taza de agua fría, 1 lata de leche evaporada (354 ml), 1 lata de leche condensada (397 g), 1 taza de leche y 1 cucharadita de vainilla.\nPreparación: 1) Prepara cada gelatina de sabor disolviendo un sobre en 1 taza de agua hirviendo; añade 1 taza de agua fría. Refrigera en recipientes separados hasta que cuajen (4 horas) y corta en cubos. 2) Espolvorea la grenetina sobre ½ taza de agua fría y deja reposar 5 minutos. 3) Caliéntala en intervalos de 10 segundos hasta que se disuelva, sin hervir. Mézclala con las tres leches y la vainilla. 4) Acomoda los cubos de colores en un molde ligeramente engrasado y vierte encima la mezcla de leche ya tibia. 5) Refrigera al menos 4 horas hasta que firme. ¡Colorida, fresca y perfecta para compartir!"
+      "slug": "champurrado",
+      "title": "Champurrado mexicano ☕🍫",
+      "caption": "Ingredientes (6 tazas): 1½ litros de leche, 100 g de masa harina, 1 litro de agua, 1 cono pequeño de piloncillo (aprox. 180 g), 1 tablilla de chocolate mexicano (90 g), 1 raja de canela y 1 pizca de sal. Preparación: 1) Disuelve la masa harina en 2 tazas del agua fría y cuélala para retirar grumos. 2) En una olla calienta el resto del agua con piloncillo y canela a fuego medio durante 8–10 minutos, hasta que se disuelva el piloncillo. 3) Agrega leche y chocolate; remueve hasta que se derrita, sin dejar que hierva fuerte. 4) Vierte la masa disuelta poco a poco, batiendo constantemente. 5) Cocina a fuego bajo 10–15 minutos, batiendo, hasta que espese; añade la pizca de sal y retira la canela. ¡Sírvelo bien caliente con pan dulce!",
+      "image": "recetas/champurrado.webp",
+      "publicImage": "https://raw.githubusercontent.com/williammartine121-sketch/sabiadatos-imagenes/main/recetas/champurrado.webp"
     }
   ]
 }
